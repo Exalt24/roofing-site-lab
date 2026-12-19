@@ -1,0 +1,8 @@
+[
+  {
+    "id": "free-quote-link-goes-to-contact",
+    "healed": false,
+    "decision": "refused",
+    "reason": "the proposed locator css a:text-is(\"Free quote\") matches 2 elements, a heal needs exactly one"
+  }
+]

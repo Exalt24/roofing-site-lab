@@ -1,0 +1,10 @@
+baseline: 9 of 10 cases pass; the defects below are judged on those 9
+caught   every phone link points at a wrong number (14 pages changed) -> click-to-call-links
+caught   every email link points at a wrong address (14 pages changed) -> email-link-is-mailto
+caught   the home page heading text is replaced (9 pages changed) -> home-heading-and-landmarks
+caught   the footer landmark is turned into a plain div (14 pages changed) -> home-heading-and-landmarks
+caught   the services link goes to a page that does not exist (13 pages changed) -> services-link-navigation
+caught   the link to the areas page is renamed in the body of the home page (9 pages changed) -> areas-link-navigation
+NOT COVERED the Areas link is renamed in the top navigation (14 pages changed) -> nothing failed. KNOWN GAP: no saved case clicks the navigation entry, so this is reported and not counted
+caught   the project links on the home page go to a missing section (9 pages changed) -> see-completed-projects-navigation, project-card-opens-detail
+caught 7 of 7 counted defects

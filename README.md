@@ -82,6 +82,14 @@ node tools/deploy_pages.mjs                               # build from Sanity an
 
 Set `PUBLIC_LEAD_ENDPOINT` when building to connect the quote form to a receiver. Set `PUBLIC_NOINDEX=true` for a staging site you do not want searched.
 
+## QA agent
+
+`tools/qa-agent/` is a test agent for a running website. It crawls the built site with Playwright, asks Claude Code in print mode to propose test cases in a closed JSON grammar of nine step kinds, refuses any case that leaves the grammar, runs the rest in Chromium and, when a locator step fails, asks the model whether the element moved or is gone. A heal is accepted only when the new locator matches exactly one element of the right kind and the case then passes, and every accepted heal is listed for a person to review. A failed text, url or count expectation is never sent to the model.
+
+Run against the built sample site on a local preview server, the agent explored 18 pages, the model proposed 10 cases, all 10 passed validation and 9 passed ([report](tools/qa-agent/runs/2026-12-19/report.md)). The tenth used a link name that matches two links, so Playwright refused to click it, and the heal was refused because the model's replacement also matched two. The first run ([report](tools/qa-agent/runs/2026-12-19-first-run/report.md)) had 12 cases: two locators were repaired by a heal and one case failed on an ambiguous locator.
+
+The saved suite was then checked against seven defects applied to the HTML on its way out of a local server (a wrong phone number or email address, a replaced heading, no footer landmark, a dead services link, a renamed Areas link in the page body, broken project links). Each failed a case that passed before ([output](tools/qa-agent/runs/2026-12-19/break-check.txt)). A renamed top navigation entry went unnoticed because no saved case clicks it, and the script prints that as a known gap. `node tools/qa-agent/mutation_check.mjs` breaks ten guards in the agent's own code one at a time and the tests turn red each time. `node --test tools/qa-agent/tests` runs 10 tests with the model replaced by a stand-in. It ran on the sample site only, in Chromium on Windows, with no iOS device.
+
 ## Layout
 
 ```
@@ -93,6 +101,7 @@ apps/site           Astro site and the CallRail swap simulator
 studio              Sanity Studio schema
 docs                HANDOVER.md (running it for a real company), VERIFY.md (how to check the tracking), REGISTER.md (the full register), COSTS.md, demo clip
 tools               seeding, deploy, Lighthouse, screenshots, GA4 payload validation, image metadata, redirect map
+tools/qa-agent      the QA agent: explore, plan with a model, validate, run, heal, with its tests and saved runs
 ```
 
 Moving a site from a builder such as Duda onto this one, including the redirect map and the launch checklist: [docs/MIGRATION.md](docs/MIGRATION.md).

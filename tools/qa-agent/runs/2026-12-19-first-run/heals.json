@@ -1,0 +1,35 @@
+[
+  {
+    "id": "home-section-headings",
+    "healed": false,
+    "decision": "not-asked",
+    "reason": "a expect_text failure is never healed: a changed expectation is a bug until a person says otherwise"
+  },
+  {
+    "id": "free-quote-cta",
+    "healed": true,
+    "decision": "locator_drift",
+    "reason": "The control still exists. In the supplied element list, 'Free quote' (nav) and 'Get a free quote' (hero) both link to /contact/. The old name 'Free quote' is a substring of both, which caused the strict mode violation. 'Get a free quote' appears in exactly one listed link, so it resolves to one element and reaches the same contact page. I could not run the locator on a live page. The only host in the data is seabreeze-roofing.example, and the lookup failed with 'No such host is known', so this rests on the element list alone.",
+    "before": {
+      "role": "link",
+      "name": "Free quote"
+    },
+    "by": {
+      "role": "link",
+      "name": "Get a free quote"
+    }
+  },
+  {
+    "id": "click-to-call-link",
+    "healed": true,
+    "decision": "locator_drift",
+    "reason": "The tel link is still on the page. a[href^='tel:'] matched several links (the header '604 555-0142', the 'Call 604 555-0142' button and the footer link), all with href tel:+1-604-555-0142, which is the value step 3 checks. The link named 'Call 604 555-0142' is unique among the listed elements. I could not re-run step 3 myself. This working directory is empty and has no test runner, and the site URL wasn't given, so the harness has to re-run it with this locator.",
+    "before": {
+      "css": "a[href^='tel:']"
+    },
+    "by": {
+      "role": "link",
+      "name": "Call 604 555-0142"
+    }
+  }
+]

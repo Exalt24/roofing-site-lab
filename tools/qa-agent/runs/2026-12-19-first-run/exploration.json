@@ -1,0 +1,524 @@
+{
+  "base": "http://127.0.0.1:4321",
+  "pages": [
+    {
+      "path": "/",
+      "status": 200,
+      "title": "Roofing and solar in West Vancouver | Seabreeze Roofing & Solar",
+      "h1": [
+        "Roofing and solar in West Vancouver, shown one finished job at a time"
+      ],
+      "h2": [
+        "What customers say",
+        "Recent projects",
+        "What we do",
+        "Where we work"
+      ],
+      "landmarks": [
+        "header",
+        "nav",
+        "main",
+        "footer"
+      ],
+      "forms": [],
+      "links": [
+        {
+          "text": "Skip to content",
+          "href": "#main"
+        },
+        {
+          "text": "Seabreeze Roofing & Solar",
+          "href": "/"
+        },
+        {
+          "text": "Projects",
+          "href": "/projects/"
+        },
+        {
+          "text": "Services",
+          "href": "/services/"
+        },
+        {
+          "text": "Areas",
+          "href": "/areas/"
+        },
+        {
+          "text": "Free quote",
+          "href": "/contact/"
+        },
+        {
+          "text": "604 555-0142",
+          "href": "tel:+1-604-555-0142"
+        },
+        {
+          "text": "Get a free quote",
+          "href": "/contact/"
+        },
+        {
+          "text": "Call 604 555-0142",
+          "href": "tel:+1-604-555-0142"
+        },
+        {
+          "text": "See completed projects",
+          "href": "/projects/"
+        },
+        {
+          "text": "Charcoal standing seam metal roof on a tree-lined home in Ambleside",
+          "href": "/projects/ambleside-standing-seam-hillside/"
+        },
+        {
+          "text": "Mossy cedar roof replaced with new cedar shakes in the British Properties",
+          "href": "/projects/british-properties-cedar-replacement/"
+        },
+        {
+          "text": "Chimney leak repaired with new step and counter flashing in Dundarave",
+          "href": "/projects/dundarave-chimney-flashing-repair/"
+        },
+        {
+          "text": "Charcoal standing seam metal roof on a tree-lined home in Ambleside Ambleside · ",
+          "href": "/projects/ambleside-standing-seam-hillside/"
+        },
+        {
+          "text": "Composite slate roof on an exposed house in Horseshoe Bay Horseshoe Bay · compos",
+          "href": "/projects/horseshoe-bay-composite-slate/"
+        },
+        {
+          "text": "Standing seam metal roof on a shaded wooded lot in Caulfeild Caulfeild · metal r",
+          "href": "/projects/caulfeild-metal-roof-wooded-lot/"
+        },
+        {
+          "text": "Metal roofing",
+          "href": "/services/metal-roofing/"
+        },
+        {
+          "text": "Asphalt shingle roofing",
+          "href": "/services/asphalt-shingle-roofing/"
+        },
+        {
+          "text": "Cedar roofing and cedar replacement",
+          "href": "/services/cedar-roofing/"
+        },
+        {
+          "text": "Composite and synthetic roofing",
+          "href": "/services/composite-roofing/"
+        },
+        {
+          "text": "Flat roofing (TPO and torch-on)",
+          "href": "/services/flat-roofing/"
+        },
+        {
+          "text": "Skylights",
+          "href": "/services/skylights/"
+        },
+        {
+          "text": "Solar installation",
+          "href": "/services/solar-installation/"
+        },
+        {
+          "text": "See the areas with completed projects",
+          "href": "/areas/"
+        },
+        {
+          "text": "604 555-0142",
+          "href": "tel:+1-604-555-0142"
+        },
+        {
+          "text": "hello@seabreeze-roofing.example",
+          "href": "mailto:hello@seabreeze-roofing.example"
+        },
+        {
+          "text": "Privacy",
+          "href": "/privacy/"
+        },
+        {
+          "text": "Call 604 555-0142",
+          "href": "tel:+1-604-555-0142"
+        },
+        {
+          "text": "Free quote",
+          "href": "/contact/"
+        }
+      ],
+      "buttons": [],
+      "imagesWithoutAlt": 0,
+      "images": 4,
+      "lang": "en-CA",
+      "metaDescription": "Roofing and solar in West Vancouver, shown through the jobs we have actually finished.",
+      "consoleErrors": []
+    },
+    {
+      "path": "/projects",
+      "status": 404,
+      "title": "404: Not Found (trailingSlash is set to \"always\")",
+      "h1": [
+        "404: Not Found (trailingSlash is set to \"always\")"
+      ],
+      "h2": [],
+      "landmarks": [
+        "main"
+      ],
+      "forms": [],
+      "links": [],
+      "buttons": [],
+      "imagesWithoutAlt": 0,
+      "images": 0,
+      "lang": "en",
+      "metaDescription": "",
+      "consoleErrors": [
+        "Failed to load resource: the server responded with a status of 404 (Not Found)"
+      ]
+    },
+    {
+      "path": "/services",
+      "status": 404,
+      "title": "404: Not Found (trailingSlash is set to \"always\")",
+      "h1": [
+        "404: Not Found (trailingSlash is set to \"always\")"
+      ],
+      "h2": [],
+      "landmarks": [
+        "main"
+      ],
+      "forms": [],
+      "links": [],
+      "buttons": [],
+      "imagesWithoutAlt": 0,
+      "images": 0,
+      "lang": "en",
+      "metaDescription": "",
+      "consoleErrors": [
+        "Failed to load resource: the server responded with a status of 404 (Not Found)"
+      ]
+    },
+    {
+      "path": "/areas",
+      "status": 404,
+      "title": "404: Not Found (trailingSlash is set to \"always\")",
+      "h1": [
+        "404: Not Found (trailingSlash is set to \"always\")"
+      ],
+      "h2": [],
+      "landmarks": [
+        "main"
+      ],
+      "forms": [],
+      "links": [],
+      "buttons": [],
+      "imagesWithoutAlt": 0,
+      "images": 0,
+      "lang": "en",
+      "metaDescription": "",
+      "consoleErrors": [
+        "Failed to load resource: the server responded with a status of 404 (Not Found)"
+      ]
+    },
+    {
+      "path": "/contact",
+      "status": 404,
+      "title": "404: Not Found (trailingSlash is set to \"always\")",
+      "h1": [
+        "404: Not Found (trailingSlash is set to \"always\")"
+      ],
+      "h2": [],
+      "landmarks": [
+        "main"
+      ],
+      "forms": [],
+      "links": [],
+      "buttons": [],
+      "imagesWithoutAlt": 0,
+      "images": 0,
+      "lang": "en",
+      "metaDescription": "",
+      "consoleErrors": [
+        "Failed to load resource: the server responded with a status of 404 (Not Found)"
+      ]
+    },
+    {
+      "path": "/projects/ambleside-standing-seam-hillside",
+      "status": 404,
+      "title": "404: Not Found (trailingSlash is set to \"always\")",
+      "h1": [
+        "404: Not Found (trailingSlash is set to \"always\")"
+      ],
+      "h2": [],
+      "landmarks": [
+        "main"
+      ],
+      "forms": [],
+      "links": [],
+      "buttons": [],
+      "imagesWithoutAlt": 0,
+      "images": 0,
+      "lang": "en",
+      "metaDescription": "",
+      "consoleErrors": [
+        "Failed to load resource: the server responded with a status of 404 (Not Found)"
+      ]
+    },
+    {
+      "path": "/projects/british-properties-cedar-replacement",
+      "status": 404,
+      "title": "404: Not Found (trailingSlash is set to \"always\")",
+      "h1": [
+        "404: Not Found (trailingSlash is set to \"always\")"
+      ],
+      "h2": [],
+      "landmarks": [
+        "main"
+      ],
+      "forms": [],
+      "links": [],
+      "buttons": [],
+      "imagesWithoutAlt": 0,
+      "images": 0,
+      "lang": "en",
+      "metaDescription": "",
+      "consoleErrors": [
+        "Failed to load resource: the server responded with a status of 404 (Not Found)"
+      ]
+    },
+    {
+      "path": "/projects/dundarave-chimney-flashing-repair",
+      "status": 404,
+      "title": "404: Not Found (trailingSlash is set to \"always\")",
+      "h1": [
+        "404: Not Found (trailingSlash is set to \"always\")"
+      ],
+      "h2": [],
+      "landmarks": [
+        "main"
+      ],
+      "forms": [],
+      "links": [],
+      "buttons": [],
+      "imagesWithoutAlt": 0,
+      "images": 0,
+      "lang": "en",
+      "metaDescription": "",
+      "consoleErrors": [
+        "Failed to load resource: the server responded with a status of 404 (Not Found)"
+      ]
+    },
+    {
+      "path": "/projects/horseshoe-bay-composite-slate",
+      "status": 404,
+      "title": "404: Not Found (trailingSlash is set to \"always\")",
+      "h1": [
+        "404: Not Found (trailingSlash is set to \"always\")"
+      ],
+      "h2": [],
+      "landmarks": [
+        "main"
+      ],
+      "forms": [],
+      "links": [],
+      "buttons": [],
+      "imagesWithoutAlt": 0,
+      "images": 0,
+      "lang": "en",
+      "metaDescription": "",
+      "consoleErrors": [
+        "Failed to load resource: the server responded with a status of 404 (Not Found)"
+      ]
+    },
+    {
+      "path": "/projects/caulfeild-metal-roof-wooded-lot",
+      "status": 404,
+      "title": "404: Not Found (trailingSlash is set to \"always\")",
+      "h1": [
+        "404: Not Found (trailingSlash is set to \"always\")"
+      ],
+      "h2": [],
+      "landmarks": [
+        "main"
+      ],
+      "forms": [],
+      "links": [],
+      "buttons": [],
+      "imagesWithoutAlt": 0,
+      "images": 0,
+      "lang": "en",
+      "metaDescription": "",
+      "consoleErrors": [
+        "Failed to load resource: the server responded with a status of 404 (Not Found)"
+      ]
+    },
+    {
+      "path": "/services/metal-roofing",
+      "status": 404,
+      "title": "404: Not Found (trailingSlash is set to \"always\")",
+      "h1": [
+        "404: Not Found (trailingSlash is set to \"always\")"
+      ],
+      "h2": [],
+      "landmarks": [
+        "main"
+      ],
+      "forms": [],
+      "links": [],
+      "buttons": [],
+      "imagesWithoutAlt": 0,
+      "images": 0,
+      "lang": "en",
+      "metaDescription": "",
+      "consoleErrors": [
+        "Failed to load resource: the server responded with a status of 404 (Not Found)"
+      ]
+    },
+    {
+      "path": "/services/asphalt-shingle-roofing",
+      "status": 404,
+      "title": "404: Not Found (trailingSlash is set to \"always\")",
+      "h1": [
+        "404: Not Found (trailingSlash is set to \"always\")"
+      ],
+      "h2": [],
+      "landmarks": [
+        "main"
+      ],
+      "forms": [],
+      "links": [],
+      "buttons": [],
+      "imagesWithoutAlt": 0,
+      "images": 0,
+      "lang": "en",
+      "metaDescription": "",
+      "consoleErrors": [
+        "Failed to load resource: the server responded with a status of 404 (Not Found)"
+      ]
+    },
+    {
+      "path": "/services/cedar-roofing",
+      "status": 404,
+      "title": "404: Not Found (trailingSlash is set to \"always\")",
+      "h1": [
+        "404: Not Found (trailingSlash is set to \"always\")"
+      ],
+      "h2": [],
+      "landmarks": [
+        "main"
+      ],
+      "forms": [],
+      "links": [],
+      "buttons": [],
+      "imagesWithoutAlt": 0,
+      "images": 0,
+      "lang": "en",
+      "metaDescription": "",
+      "consoleErrors": [
+        "Failed to load resource: the server responded with a status of 404 (Not Found)"
+      ]
+    },
+    {
+      "path": "/services/composite-roofing",
+      "status": 404,
+      "title": "404: Not Found (trailingSlash is set to \"always\")",
+      "h1": [
+        "404: Not Found (trailingSlash is set to \"always\")"
+      ],
+      "h2": [],
+      "landmarks": [
+        "main"
+      ],
+      "forms": [],
+      "links": [],
+      "buttons": [],
+      "imagesWithoutAlt": 0,
+      "images": 0,
+      "lang": "en",
+      "metaDescription": "",
+      "consoleErrors": [
+        "Failed to load resource: the server responded with a status of 404 (Not Found)"
+      ]
+    },
+    {
+      "path": "/services/flat-roofing",
+      "status": 404,
+      "title": "404: Not Found (trailingSlash is set to \"always\")",
+      "h1": [
+        "404: Not Found (trailingSlash is set to \"always\")"
+      ],
+      "h2": [],
+      "landmarks": [
+        "main"
+      ],
+      "forms": [],
+      "links": [],
+      "buttons": [],
+      "imagesWithoutAlt": 0,
+      "images": 0,
+      "lang": "en",
+      "metaDescription": "",
+      "consoleErrors": [
+        "Failed to load resource: the server responded with a status of 404 (Not Found)"
+      ]
+    },
+    {
+      "path": "/services/skylights",
+      "status": 404,
+      "title": "404: Not Found (trailingSlash is set to \"always\")",
+      "h1": [
+        "404: Not Found (trailingSlash is set to \"always\")"
+      ],
+      "h2": [],
+      "landmarks": [
+        "main"
+      ],
+      "forms": [],
+      "links": [],
+      "buttons": [],
+      "imagesWithoutAlt": 0,
+      "images": 0,
+      "lang": "en",
+      "metaDescription": "",
+      "consoleErrors": [
+        "Failed to load resource: the server responded with a status of 404 (Not Found)"
+      ]
+    },
+    {
+      "path": "/services/solar-installation",
+      "status": 404,
+      "title": "404: Not Found (trailingSlash is set to \"always\")",
+      "h1": [
+        "404: Not Found (trailingSlash is set to \"always\")"
+      ],
+      "h2": [],
+      "landmarks": [
+        "main"
+      ],
+      "forms": [],
+      "links": [],
+      "buttons": [],
+      "imagesWithoutAlt": 0,
+      "images": 0,
+      "lang": "en",
+      "metaDescription": "",
+      "consoleErrors": [
+        "Failed to load resource: the server responded with a status of 404 (Not Found)"
+      ]
+    },
+    {
+      "path": "/privacy",
+      "status": 404,
+      "title": "404: Not Found (trailingSlash is set to \"always\")",
+      "h1": [
+        "404: Not Found (trailingSlash is set to \"always\")"
+      ],
+      "h2": [],
+      "landmarks": [
+        "main"
+      ],
+      "forms": [],
+      "links": [],
+      "buttons": [],
+      "imagesWithoutAlt": 0,
+      "images": 0,
+      "lang": "en",
+      "metaDescription": "",
+      "consoleErrors": [
+        "Failed to load resource: the server responded with a status of 404 (Not Found)"
+      ]
+    }
+  ]
+}

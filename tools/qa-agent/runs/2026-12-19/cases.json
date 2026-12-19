@@ -1,0 +1,264 @@
+[
+  {
+    "id": "home-heading-and-landmarks",
+    "title": "Home page has its main heading and page landmarks",
+    "why": "A missing h1 or landmark hurts screen reader users and search engines.",
+    "steps": [
+      {
+        "do": "goto",
+        "path": "/"
+      },
+      {
+        "do": "expect_text",
+        "by": {
+          "css": "h1"
+        },
+        "contains": "Roofing and solar in West Vancouver"
+      },
+      {
+        "do": "expect_visible",
+        "by": {
+          "css": "header"
+        }
+      },
+      {
+        "do": "expect_visible",
+        "by": {
+          "css": "main"
+        }
+      },
+      {
+        "do": "expect_visible",
+        "by": {
+          "css": "footer"
+        }
+      }
+    ]
+  },
+  {
+    "id": "home-section-headings",
+    "title": "Home page section headings are all present",
+    "why": "A section dropped from the home page would go unnoticed without a check.",
+    "steps": [
+      {
+        "do": "goto",
+        "path": "/"
+      },
+      {
+        "do": "expect_visible",
+        "by": {
+          "role": "heading",
+          "name": "What customers say"
+        }
+      },
+      {
+        "do": "expect_visible",
+        "by": {
+          "role": "heading",
+          "name": "Recent projects"
+        }
+      },
+      {
+        "do": "expect_visible",
+        "by": {
+          "role": "heading",
+          "name": "What we do"
+        }
+      },
+      {
+        "do": "expect_visible",
+        "by": {
+          "role": "heading",
+          "name": "Where we work"
+        }
+      }
+    ]
+  },
+  {
+    "id": "free-quote-link-goes-to-contact",
+    "title": "Free quote link opens the contact page",
+    "why": "The main call to action is how a visitor asks for a quote, and a broken link stops them.",
+    "steps": [
+      {
+        "do": "goto",
+        "path": "/"
+      },
+      {
+        "do": "expect_attr",
+        "by": {
+          "role": "link",
+          "name": "Free quote"
+        },
+        "attr": "href",
+        "contains": "/contact/"
+      },
+      {
+        "do": "click",
+        "by": {
+          "role": "link",
+          "name": "Free quote"
+        }
+      },
+      {
+        "do": "expect_url",
+        "matches": "/contact"
+      }
+    ]
+  },
+  {
+    "id": "see-completed-projects-navigation",
+    "title": "See completed projects link reaches the projects page",
+    "why": "Projects are the main proof of work, and a dead link hides them.",
+    "steps": [
+      {
+        "do": "goto",
+        "path": "/"
+      },
+      {
+        "do": "click",
+        "by": {
+          "role": "link",
+          "name": "See completed projects"
+        }
+      },
+      {
+        "do": "expect_url",
+        "matches": "/projects"
+      }
+    ]
+  },
+  {
+    "id": "services-link-navigation",
+    "title": "Services link reaches the services page",
+    "why": "Visitors who want to know what the company does need to get to the services page.",
+    "steps": [
+      {
+        "do": "goto",
+        "path": "/"
+      },
+      {
+        "do": "click",
+        "by": {
+          "role": "link",
+          "name": "Services",
+          "exact": true
+        }
+      },
+      {
+        "do": "expect_url",
+        "matches": "/services"
+      }
+    ]
+  },
+  {
+    "id": "areas-link-navigation",
+    "title": "Areas link reaches the areas page",
+    "why": "Visitors checking whether the company works in their neighbourhood must be able to reach the areas page.",
+    "steps": [
+      {
+        "do": "goto",
+        "path": "/"
+      },
+      {
+        "do": "click",
+        "by": {
+          "role": "link",
+          "name": "See the areas with completed projects"
+        }
+      },
+      {
+        "do": "expect_url",
+        "matches": "/areas"
+      }
+    ]
+  },
+  {
+    "id": "project-card-opens-detail",
+    "title": "A project card opens its project detail page",
+    "why": "A broken project card would stop a visitor from seeing the finished job they clicked on.",
+    "steps": [
+      {
+        "do": "goto",
+        "path": "/"
+      },
+      {
+        "do": "click",
+        "by": {
+          "role": "link",
+          "name": "Mossy cedar roof replaced with new cedar shakes in the British Properties"
+        }
+      },
+      {
+        "do": "expect_url",
+        "matches": "/projects/british-properties-cedar-replacement"
+      }
+    ]
+  },
+  {
+    "id": "service-link-opens-service-page",
+    "title": "A service link opens its service page",
+    "why": "Service pages are where a visitor decides on a roof type, so a broken link loses that lead.",
+    "steps": [
+      {
+        "do": "goto",
+        "path": "/"
+      },
+      {
+        "do": "click",
+        "by": {
+          "role": "link",
+          "name": "Asphalt shingle roofing"
+        }
+      },
+      {
+        "do": "expect_url",
+        "matches": "/services/asphalt-shingle-roofing"
+      }
+    ]
+  },
+  {
+    "id": "click-to-call-links",
+    "title": "Phone links dial the right number",
+    "why": "A wrong or missing tel link means mobile visitors cannot call the company with one tap.",
+    "steps": [
+      {
+        "do": "goto",
+        "path": "/"
+      },
+      {
+        "do": "expect_count_at_least",
+        "by": {
+          "css": "a[href='tel:+1-604-555-0142']"
+        },
+        "n": 3
+      }
+    ]
+  },
+  {
+    "id": "email-link-is-mailto",
+    "title": "Email address is a working mailto link",
+    "why": "If the email address is not a mailto link, visitors cannot contact the company by email in one click.",
+    "steps": [
+      {
+        "do": "goto",
+        "path": "/"
+      },
+      {
+        "do": "expect_visible",
+        "by": {
+          "role": "link",
+          "name": "hello@seabreeze-roofing.example"
+        }
+      },
+      {
+        "do": "expect_attr",
+        "by": {
+          "role": "link",
+          "name": "hello@seabreeze-roofing.example"
+        },
+        "attr": "href",
+        "contains": "mailto:hello@seabreeze-roofing.example"
+      }
+    ]
+  }
+]

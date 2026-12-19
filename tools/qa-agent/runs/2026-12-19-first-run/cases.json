@@ -1,0 +1,280 @@
+[
+  {
+    "id": "home-h1-visible",
+    "title": "Home page shows its main heading",
+    "why": "A missing or broken H1 means the page failed to render its main message.",
+    "steps": [
+      {
+        "do": "goto",
+        "path": "/"
+      },
+      {
+        "do": "expect_text",
+        "by": {
+          "css": "h1"
+        },
+        "contains": "Roofing and solar in West Vancouver"
+      }
+    ]
+  },
+  {
+    "id": "home-landmarks-present",
+    "title": "Home page has header, nav, main and footer landmarks",
+    "why": "Missing landmarks break screen reader navigation and usually point to a broken layout.",
+    "steps": [
+      {
+        "do": "goto",
+        "path": "/"
+      },
+      {
+        "do": "expect_visible",
+        "by": {
+          "css": "header"
+        }
+      },
+      {
+        "do": "expect_visible",
+        "by": {
+          "css": "nav"
+        }
+      },
+      {
+        "do": "expect_visible",
+        "by": {
+          "css": "main"
+        }
+      },
+      {
+        "do": "expect_visible",
+        "by": {
+          "css": "footer"
+        }
+      }
+    ]
+  },
+  {
+    "id": "home-section-headings",
+    "title": "All home page sections render",
+    "why": "A section that fails to render hides social proof or service info from visitors.",
+    "steps": [
+      {
+        "do": "goto",
+        "path": "/"
+      },
+      {
+        "do": "expect_text",
+        "by": {
+          "css": "h2"
+        },
+        "contains": "What customers say"
+      },
+      {
+        "do": "expect_text",
+        "contains": "Recent projects"
+      },
+      {
+        "do": "expect_text",
+        "contains": "What we do"
+      },
+      {
+        "do": "expect_text",
+        "contains": "Where we work"
+      }
+    ]
+  },
+  {
+    "id": "home-project-cards-listed",
+    "title": "Home page lists several recent project links",
+    "why": "Empty project cards would leave visitors with no proof of finished work.",
+    "steps": [
+      {
+        "do": "goto",
+        "path": "/"
+      },
+      {
+        "do": "expect_count_at_least",
+        "by": {
+          "css": "a[href^='/projects/']"
+        },
+        "n": 5
+      }
+    ]
+  },
+  {
+    "id": "nav-services",
+    "title": "Services link goes to the services page",
+    "why": "A broken main nav link stops visitors from seeing what is offered.",
+    "steps": [
+      {
+        "do": "goto",
+        "path": "/"
+      },
+      {
+        "do": "click",
+        "by": {
+          "role": "link",
+          "name": "Services"
+        }
+      },
+      {
+        "do": "expect_url",
+        "matches": "/services"
+      }
+    ]
+  },
+  {
+    "id": "nav-completed-projects",
+    "title": "See completed projects goes to projects",
+    "why": "This is the main call to action for browsing finished work.",
+    "steps": [
+      {
+        "do": "goto",
+        "path": "/"
+      },
+      {
+        "do": "click",
+        "by": {
+          "role": "link",
+          "name": "See completed projects"
+        }
+      },
+      {
+        "do": "expect_url",
+        "matches": "/projects"
+      }
+    ]
+  },
+  {
+    "id": "nav-areas",
+    "title": "Areas link goes to the areas page",
+    "why": "Visitors checking whether the company serves their neighbourhood must be able to reach this page.",
+    "steps": [
+      {
+        "do": "goto",
+        "path": "/"
+      },
+      {
+        "do": "click",
+        "by": {
+          "role": "link",
+          "name": "See the areas with completed projects"
+        }
+      },
+      {
+        "do": "expect_url",
+        "matches": "/areas"
+      }
+    ]
+  },
+  {
+    "id": "free-quote-cta",
+    "title": "Free quote button reaches the contact page",
+    "why": "If the quote link is broken, visitors cannot reach the contact form.",
+    "steps": [
+      {
+        "do": "goto",
+        "path": "/"
+      },
+      {
+        "do": "click",
+        "by": {
+          "role": "link",
+          "name": "Free quote"
+        }
+      },
+      {
+        "do": "expect_url",
+        "matches": "/contact"
+      }
+    ]
+  },
+  {
+    "id": "project-card-opens-detail",
+    "title": "A project card opens its project page",
+    "why": "Broken card links hide the proof of work visitors want to see.",
+    "steps": [
+      {
+        "do": "goto",
+        "path": "/"
+      },
+      {
+        "do": "click",
+        "by": {
+          "role": "link",
+          "name": "Mossy cedar roof replaced with new cedar shakes in the British Properties"
+        }
+      },
+      {
+        "do": "expect_url",
+        "matches": "/projects/british-properties-cedar-replacement"
+      }
+    ]
+  },
+  {
+    "id": "service-link-opens-detail",
+    "title": "Metal roofing link opens its service page",
+    "why": "Service links on the home page are a main route to detailed offers.",
+    "steps": [
+      {
+        "do": "goto",
+        "path": "/"
+      },
+      {
+        "do": "click",
+        "by": {
+          "role": "link",
+          "name": "Metal roofing"
+        }
+      },
+      {
+        "do": "expect_url",
+        "matches": "/services/metal-roofing"
+      }
+    ]
+  },
+  {
+    "id": "click-to-call-link",
+    "title": "Phone links use the correct tel number",
+    "why": "A wrong or missing tel link means mobile visitors cannot call the company.",
+    "steps": [
+      {
+        "do": "goto",
+        "path": "/"
+      },
+      {
+        "do": "expect_count_at_least",
+        "by": {
+          "css": "a[href^='tel:']"
+        },
+        "n": 2
+      },
+      {
+        "do": "expect_attr",
+        "by": {
+          "css": "a[href^='tel:']"
+        },
+        "attr": "href",
+        "contains": "tel:+1-604-555-0142"
+      }
+    ]
+  },
+  {
+    "id": "email-link-correct",
+    "title": "Email link points to the company address",
+    "why": "A wrong mailto address sends enquiries to the wrong place or loses them.",
+    "steps": [
+      {
+        "do": "goto",
+        "path": "/"
+      },
+      {
+        "do": "expect_attr",
+        "by": {
+          "css": "a[href^='mailto:']"
+        },
+        "attr": "href",
+        "contains": "mailto:hello@seabreeze-roofing.example"
+      }
+    ]
+  }
+]

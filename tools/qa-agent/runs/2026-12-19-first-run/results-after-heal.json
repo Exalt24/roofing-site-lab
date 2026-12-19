@@ -1,0 +1,110 @@
+[
+  {
+    "id": "home-h1-visible",
+    "title": "Home page shows its main heading",
+    "status": "pass",
+    "failedStep": null,
+    "error": null,
+    "url": "http://127.0.0.1:4321/",
+    "consoleErrors": []
+  },
+  {
+    "id": "home-landmarks-present",
+    "title": "Home page has header, nav, main and footer landmarks",
+    "status": "pass",
+    "failedStep": null,
+    "error": null,
+    "url": "http://127.0.0.1:4321/",
+    "consoleErrors": []
+  },
+  {
+    "id": "home-section-headings",
+    "title": "All home page sections render",
+    "status": "fail",
+    "failedStep": 1,
+    "error": "locator.innerText: Error: strict mode violation: locator('h2') resolved to 4 elements:",
+    "url": "http://127.0.0.1:4321/",
+    "consoleErrors": []
+  },
+  {
+    "id": "home-project-cards-listed",
+    "title": "Home page lists several recent project links",
+    "status": "pass",
+    "failedStep": null,
+    "error": null,
+    "url": "http://127.0.0.1:4321/",
+    "consoleErrors": []
+  },
+  {
+    "id": "nav-services",
+    "title": "Services link goes to the services page",
+    "status": "pass",
+    "failedStep": null,
+    "error": null,
+    "url": "http://127.0.0.1:4321/services/",
+    "consoleErrors": []
+  },
+  {
+    "id": "nav-completed-projects",
+    "title": "See completed projects goes to projects",
+    "status": "pass",
+    "failedStep": null,
+    "error": null,
+    "url": "http://127.0.0.1:4321/projects/",
+    "consoleErrors": []
+  },
+  {
+    "id": "nav-areas",
+    "title": "Areas link goes to the areas page",
+    "status": "pass",
+    "failedStep": null,
+    "error": null,
+    "url": "http://127.0.0.1:4321/areas/",
+    "consoleErrors": []
+  },
+  {
+    "id": "free-quote-cta",
+    "title": "Free quote button reaches the contact page",
+    "status": "pass",
+    "failedStep": null,
+    "error": null,
+    "url": "http://127.0.0.1:4321/contact/",
+    "consoleErrors": []
+  },
+  {
+    "id": "project-card-opens-detail",
+    "title": "A project card opens its project page",
+    "status": "pass",
+    "failedStep": null,
+    "error": null,
+    "url": "http://127.0.0.1:4321/projects/british-properties-cedar-replacement/",
+    "consoleErrors": []
+  },
+  {
+    "id": "service-link-opens-detail",
+    "title": "Metal roofing link opens its service page",
+    "status": "pass",
+    "failedStep": null,
+    "error": null,
+    "url": "http://127.0.0.1:4321/services/metal-roofing/",
+    "consoleErrors": []
+  },
+  {
+    "id": "click-to-call-link",
+    "title": "Phone links use the correct tel number",
+    "status": "pass",
+    "failedStep": null,
+    "error": null,
+    "url": "http://127.0.0.1:4321/",
+    "consoleErrors": []
+  },
+  {
+    "id": "email-link-correct",
+    "title": "Email link points to the company address",
+    "status": "pass",
+    "failedStep": null,
+    "error": null,
+    "url": "http://127.0.0.1:4321/",
+    "consoleErrors": []
+  }
+]

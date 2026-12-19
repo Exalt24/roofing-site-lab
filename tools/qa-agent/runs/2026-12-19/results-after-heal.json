@@ -1,0 +1,92 @@
+[
+  {
+    "id": "home-heading-and-landmarks",
+    "title": "Home page has its main heading and page landmarks",
+    "status": "pass",
+    "failedStep": null,
+    "error": null,
+    "url": "http://127.0.0.1:4321/",
+    "consoleErrors": []
+  },
+  {
+    "id": "home-section-headings",
+    "title": "Home page section headings are all present",
+    "status": "pass",
+    "failedStep": null,
+    "error": null,
+    "url": "http://127.0.0.1:4321/",
+    "consoleErrors": []
+  },
+  {
+    "id": "free-quote-link-goes-to-contact",
+    "title": "Free quote link opens the contact page",
+    "status": "fail",
+    "failedStep": 1,
+    "error": "locator.getAttribute: Error: strict mode violation: getByRole('link', { name: 'Free quote' }) resolved to 2 elements:",
+    "url": "http://127.0.0.1:4321/",
+    "consoleErrors": []
+  },
+  {
+    "id": "see-completed-projects-navigation",
+    "title": "See completed projects link reaches the projects page",
+    "status": "pass",
+    "failedStep": null,
+    "error": null,
+    "url": "http://127.0.0.1:4321/projects/",
+    "consoleErrors": []
+  },
+  {
+    "id": "services-link-navigation",
+    "title": "Services link reaches the services page",
+    "status": "pass",
+    "failedStep": null,
+    "error": null,
+    "url": "http://127.0.0.1:4321/services/",
+    "consoleErrors": []
+  },
+  {
+    "id": "areas-link-navigation",
+    "title": "Areas link reaches the areas page",
+    "status": "pass",
+    "failedStep": null,
+    "error": null,
+    "url": "http://127.0.0.1:4321/areas/",
+    "consoleErrors": []
+  },
+  {
+    "id": "project-card-opens-detail",
+    "title": "A project card opens its project detail page",
+    "status": "pass",
+    "failedStep": null,
+    "error": null,
+    "url": "http://127.0.0.1:4321/projects/british-properties-cedar-replacement/",
+    "consoleErrors": []
+  },
+  {
+    "id": "service-link-opens-service-page",
+    "title": "A service link opens its service page",
+    "status": "pass",
+    "failedStep": null,
+    "error": null,
+    "url": "http://127.0.0.1:4321/services/asphalt-shingle-roofing/",
+    "consoleErrors": []
+  },
+  {
+    "id": "click-to-call-links",
+    "title": "Phone links dial the right number",
+    "status": "pass",
+    "failedStep": null,
+    "error": null,
+    "url": "http://127.0.0.1:4321/",
+    "consoleErrors": []
+  },
+  {
+    "id": "email-link-is-mailto",
+    "title": "Email address is a working mailto link",
+    "status": "pass",
+    "failedStep": null,
+    "error": null,
+    "url": "http://127.0.0.1:4321/",
+    "consoleErrors": []
+  }
+]
