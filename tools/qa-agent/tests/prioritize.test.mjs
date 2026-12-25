@@ -1,4 +1,4 @@
-// Offline tests for the case ordering. The model is a stand-in function. Run: node --test tools/qa-agent/tests
+// Offline tests for the case ordering. The model is a stand-in function. Run: node --test "tools/qa-agent/tests/*.test.mjs"
 import test from "node:test";
 import assert from "node:assert/strict";
 import { changedPages, score, prioritize } from "../prioritize.mjs";

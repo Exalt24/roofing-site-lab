@@ -1,6 +1,6 @@
 // Tests for the QA agent. The model is replaced by a stand-in function, so these run offline: the validator, the explorer,
 // the runner and the heal rules are checked against a small fixture site served from memory, with a passing case and a
-// refusal for each rule. Run: node --test tools/qa-agent/tests
+// refusal for each rule. Run: node --test "tools/qa-agent/tests/*.test.mjs"
 import "./fast_env.mjs";
 import test from "node:test";
 import assert from "node:assert/strict";
