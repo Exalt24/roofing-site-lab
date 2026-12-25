@@ -90,6 +90,8 @@ Run against the built sample site on a local preview server, the agent explored 
 
 The saved suite was then checked against seven defects applied to the HTML on its way out of a local server (a wrong phone number or email address, a replaced heading, no footer landmark, a dead services link, a renamed Areas link in the page body, broken project links). Each failed a case that passed before ([output](tools/qa-agent/runs/2026-12-19/break-check.txt)). A renamed top navigation entry went unnoticed because no saved case clicks it, and the script prints that as a known gap. `node tools/qa-agent/mutation_check.mjs` breaks ten guards in the agent's own code one at a time and the tests turn red each time. `node --test tools/qa-agent/tests` runs 10 tests with the model replaced by a stand-in. It ran on the sample site only, in Chromium on Windows, with no iOS device.
 
+`node tools/qa-agent/prioritize.mjs` orders the saved cases before a run: a case that visits a page changed since the last exploration comes first, then a case that failed last time. With `--model` the model may reorder them, and its answer is used only if it lists every case exactly once. The [saved output](tools/qa-agent/runs/2026-12-19/prioritize.txt) comes from the saved run with one page's heading changed by hand.
+
 ## Layout
 
 ```

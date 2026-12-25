@@ -1,0 +1,12 @@
+changed pages: /services
+ordered by model
+1. services-link-navigation  Signal: visits changed page /services
+2. service-link-opens-service-page  Inferred from the title only, not run or verified: likely related to the changed services page
+3. free-quote-link-goes-to-contact  Signal: failed last run
+4. project-card-opens-detail  No signals; ranked by title as a two-level navigation flow
+5. see-completed-projects-navigation  No signals; cross-page navigation
+6. areas-link-navigation  No signals; cross-page navigation
+7. click-to-call-links  No signals; phone link check
+8. email-link-is-mailto  No signals; email link check
+9. home-section-headings  No signals; static content check
+10. home-heading-and-landmarks  No signals; basic page structure check
